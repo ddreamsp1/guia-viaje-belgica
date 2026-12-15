@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="only light" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Bélgica" />
+  <meta name="robots" content="noindex" />
+  <title>Bélgica en Navidad</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="stylesheet" href="vendor/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bar" id="bar" hidden>
+    <button type="button" id="back" class="back">‹ Inicio</button>
+    <span id="bar-title"></span>
+  </div>
+  <main id="main"></main>
+  <a class="fab" id="fab" href="#/mapa"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg> Mapa</a>
+  <script src="data.js"></script>
+  <script src="geo.js"></script>
+  <script src="wiki.js"></script>
+  <script src="why.js"></script>
+  <script src="meta.js"></script>
+  <script src="vendor/leaflet.js"></script>
+  <script src="explore.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
