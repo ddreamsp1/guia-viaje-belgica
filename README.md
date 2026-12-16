@@ -7,7 +7,7 @@ Funciona sin conexión.
 > **Caso de estudio de producto con IA.** La app nació de un viaje real de dos personas y se construyó en conversación con un asistente de IA (Claude Code), iterando con el feedback de los viajeros antes y durante el viaje.
 > Para publicarla se han anonimizado los datos personales: hoteles, vuelos, reservas, fechas y perfiles de los viajeros.
 
-**Demo:** abre la app en el móvil y usa *Compartir → Añadir a pantalla de inicio*.
+**Demo:** [guia-viaje-belgica.vercel.app](https://guia-viaje-belgica.vercel.app/). Ábrela en el móvil y usa *Compartir → Añadir a pantalla de inicio*.
 Las fechas son relativas al día de hoy: el día 1 es el viernes más cercano, así que siempre verás la previsión del tiempo y el modo «Hoy».
 Para ver otro momento del viaje, añade `?hoy=AAAA-MM-DDTHH:MM` a la URL.
 
