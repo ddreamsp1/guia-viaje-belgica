@@ -92,3 +92,13 @@ Esta versión no contiene datos personales:
 - **Viajeros:** perfiles genéricos.
 
 La app original, con los datos reales, sigue en un repositorio privado.
+
+## Licencia
+
+El código está bajo licencia [MIT](./LICENSE).
+
+Componentes y datos de terceros, con sus propias licencias:
+
+- **Leaflet** (`vendor/`): licencia BSD-2-Clause, indicada en la cabecera de sus archivos.
+- **Textos e imágenes de Wikipedia y Wikimedia Commons**: se cargan en directo y mantienen la licencia y la autoría de su fuente.
+- **Previsión del tiempo** (Open-Meteo) y **trenes** (iRail): datos consultados en directo según las condiciones de cada servicio.
